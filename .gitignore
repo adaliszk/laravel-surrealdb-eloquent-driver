@@ -1,0 +1,17 @@
+# Environment and Editors
+.idea
+.vscode
+.fleet
+.zed
+**/.DS_Store
+**/*.iml
+
+# Packages & Secrets
+/vendor
+/.env*
+
+# Artifacts
+**/build
+**/result
+**/temp
+/dprint.local.json

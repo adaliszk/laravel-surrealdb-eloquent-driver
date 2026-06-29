@@ -1,0 +1,6 @@
+{
+  "extends": "./dprint.local.json",
+  "excludes": [
+    "storage/**/*"
+  ]
+}

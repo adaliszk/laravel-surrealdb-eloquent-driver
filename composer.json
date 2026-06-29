@@ -1,0 +1,43 @@
+{
+  "type": "library",
+  "name": "adaliszk/laravel-surrealdb",
+  "description": "Library that integrates SurrealDB into Laravel",
+  "license": "MIT",
+  "require": {
+    "php": "^8.3",
+    "surrealdb/surrealdb.php": "^1.0",
+    "illuminate/container": "^12",
+    "illuminate/database": "^12",
+    "illuminate/events": "^12",
+    "illuminate/support": "^12"
+  },
+  "require-dev": {
+    "php-static-analysis/attributes": "^0.5",
+    "laravel/laravel": "^12",
+    "pestphp/pest": "^4.7",
+    "pestphp/pest-plugin": "^4.0",
+    "pestphp/pest-plugin-laravel": "^4.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "AdaLiszk\\Laravel\\Surreal\\": "source/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "AdaLiszk\\Laravel\\Surreal\\Test\\": "test/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "SurrealServiceProvider"
+      ]
+    }
+  },
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  }
+}
